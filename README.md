@@ -68,7 +68,3 @@ Clean web experiences. Useful tools. Always learning by building.
     </picture>
   </a>
 </p>
-
-<p align="center">
-<sub>Generated from GitHub data every six hours, not on each profile visit. Past-year activity; UTC streak. <a href="docs/profile-stats.md">How stats refresh</a> · <a href="https://github.com/Parth-Jadhav-2004/Parth-Jadhav-2004/actions/workflows/profile-stats.yml">Refresh status</a></sub>
-</p>
