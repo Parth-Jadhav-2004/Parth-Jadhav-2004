@@ -1,40 +1,20 @@
-<div align="center">
-
-# Parth Jadhav
-
-**Software engineer building practical AI products.**
-
-Clean web experiences. Useful tools. Always learning by building.
-
 <p align="center">
-  <a href="https://www.parthjadhav.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg" />
-      <img height="28" alt="Website" src="assets/website-light.svg" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/paarthjadhav">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/x-dark.svg" />
-      <img height="28" alt="X" src="assets/x-light.svg" />
-    </picture>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/jadhav-parth/">
-    <img height="28" alt="LinkedIn" src="assets/linkedin.svg" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/thepaarthjadhav/">
-    <img height="28" alt="Instagram" src="assets/instagram.svg" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:jadhavparth2004@gmail.com">
-    <img height="28" alt="Email" src="assets/gmail.svg" />
-  </a>
+  <img src="header.jpg" width="100%" alt="Fallen Angel">
 </p>
 
-</div>
+<p align="center"><i>Fallen, but deployed.</i></p>
+
+<p align="center">
+  Software engineer building AI products and web apps.
+</p>
+
+<p align="center">
+  <a href="https://www.parthjadhav.dev">Website</a> ·
+  <a href="https://x.com/paarthjadhav">X</a> ·
+  <a href="https://www.linkedin.com/in/jadhav-parth/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/thepaarthjadhav/">Instagram</a> ·
+  <a href="mailto:jadhavparth2004@gmail.com">Email</a>
+</p>
 
 ## What I work with
 
