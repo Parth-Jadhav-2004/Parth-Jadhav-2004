@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="header.jpg" width="100%" alt="Fallen, but deployed.">
+  <img src="assets/header.jpg" width="100%" alt="Fallen, but deployed.">
 </p>
 
 <p align="center">
